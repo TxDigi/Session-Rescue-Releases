@@ -4,11 +4,21 @@
         <title>Session Rescue</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Sun, 29 Nov 2026 20:22:14 -0600</pubDate>
-            <sparkle:version>32</sparkle:version>
+            <pubDate>Sun, 29 Nov 2026 22:09:32 -0600</pubDate>
+            <sparkle:version>33</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/TxDigi/Session-Rescue-Releases/releases/download/v0.1.0-32/Session.Rescue.Studio.Pilot.Build.32.zip" length="3195734" type="application/octet-stream" sparkle:edSignature="K+Pwby5kCBgHEai2fA+9F3wfhX3GjoMJ8F0myk4jgrWGtjTF4g5OD/xb84GXnj9eWErJNlt+ibPKchiBDaPLDQ=="/>
+            <description sparkle:format="markdown"><![CDATA[Session Rescue 0.1.0 Build 33 is a test release for studio computers.
+
+The installer places Session Rescue in Applications and starts its menu bar app for the signed-in user. The app checks this GitHub repository for signed updates.
+
+Cloud backups now write directly to a folder selected in Finder from Google Drive for desktop, Box Drive, or Dropbox. Install and sign in to the provider's desktop app first. Session Rescue verifies the local copy. Check the provider app to confirm that upload has finished; the provider may cache data on the Mac.
+
+**If you used a cloud folder in Build 32, select that destination again in Build 33.** The old internal staging path is blocked from new backups.
+
+Direct in-app feedback is unavailable in this build while its dedicated receiving service is being set up. Large files, offline retries, cloud recovery, clean-Mac installation, and the studio Pro Tools test matrix remain to be verified. Use disposable sessions for this pilot.
+]]></description>
+            <enclosure url="https://github.com/TxDigi/Session-Rescue-Releases/releases/download/v0.1.0-33/Session.Rescue.Build.33.zip" length="3149400" type="application/octet-stream" sparkle:edSignature="tGVDUTlrf9R7/sLj3rGWRq5a8JYcZtC0E9qzwtORREkIRLBpEmVYiHpYj1NOeoKhaS0BqlwF8yfaRu3xnnAIDQ=="/>
         </item>
     </channel>
 </rss>
