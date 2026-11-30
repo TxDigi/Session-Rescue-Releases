@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Session Rescue</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Sun, 29 Nov 2026 20:22:14 -0600</pubDate>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/TxDigi/Session-Rescue-Releases/releases/download/v0.1.0-32/Session.Rescue.Studio.Pilot.Build.32.zip" length="3195734" type="application/octet-stream" sparkle:edSignature="K+Pwby5kCBgHEai2fA+9F3wfhX3GjoMJ8F0myk4jgrWGtjTF4g5OD/xb84GXnj9eWErJNlt+ibPKchiBDaPLDQ=="/>
+        </item>
+    </channel>
+</rss>
